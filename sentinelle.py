@@ -8,6 +8,12 @@ def alerter(texte):
     """Envoie une alerte de priorite haute.""" 
     return
 
+HISTORIQUE = []
+
+def compter_messages():
+    """Retourne le nombre de messages enregistrés."""
+    return len(HISTORIQUE)
+
 recevoir_message(texte, priorite="alerte")
 
 if __name__ == "__main__":
